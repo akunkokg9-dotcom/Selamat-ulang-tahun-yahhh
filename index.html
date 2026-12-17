@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#fff3f7">
+<title>Barakallah fii Umrik, Madina</title>
+<meta name="claude:search" content="Kartu ucapan ulang tahun interaktif bernuansa pink, mutiara, dan Islami, dengan bulan sabit, lampion, dan doa. Penerima membuka pesan spesial, lalu menjawab undangan perayaan: memilih tujuan pendakian dan tanggal di kalender Desember 2026, lalu mengirim pilihannya lewat WhatsApp. Mirip e-card atau undangan digital.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Aref+Ruqaa:wght@700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff3f7;--bg2:#ffe0ec;--card:#fffafc;--ink:#5c3e4f;--soft:#8c667a;--rose:#d4709a;--rosed:#b24f79;--onrose:#fff;--blush:#f9d5e3;--gold:#a9803f;--goldl:#e8cf9b;--line:#efc3d4;--shadow:#b24f7926;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#2a1426;--bg2:#431f3a;--card:#35192f;--ink:#f7e5ee;--soft:#d0a8ba;--rose:#f08fb4;--rosed:#f4a3c2;--onrose:#3a1430;--blush:#5e2f4f;--gold:#e5c88e;--goldl:#f3dfb2;--line:#6a3a5b;--shadow:#0006;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#2a1426;--bg2:#431f3a;--card:#35192f;--ink:#f7e5ee;--soft:#d0a8ba;--rose:#f08fb4;--rosed:#f4a3c2;--onrose:#3a1430;--blush:#5e2f4f;--gold:#e5c88e;--goldl:#f3dfb2;--line:#6a3a5b;--shadow:#0006;color-scheme:dark}
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*:before,*:after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "Figtree",system-ui,sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(ellipse 90% 55% at 50% 0,var(--bg2),transparent 72%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%23c98aa6' stroke-opacity='.2'%3E%3Crect x='18' y='18' width='28' height='28'/%3E%3Crect x='18' y='18' width='28' height='28' transform='rotate(45 32 32)'/%3E%3C/g%3E%3C/svg%3E")}
+#stars{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.star{position:absolute;color:var(--gold);opacity:.5;animation:twinkle 3s ease-in-out infinite alternate}
+.page{position:relative;z-index:1;max-width:860px;margin:auto;padding:0 18px 56px}
+button{font:600 15px/1.2 "Figtree",sans-serif;color:var(--ink);border-radius:99px;padding:14px 24px;border:1px solid var(--line);background:var(--card);cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s}
+button:hover:not(:disabled){transform:translateY(-2px);box-shadow:0 8px 18px var(--shadow)}
+button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.primary,.send{background:linear-gradient(135deg,var(--rose),var(--rosed));color:var(--onrose);border-color:transparent}
+.primary,.send{background:linear-gradient(135deg,var(--rose),var(--rosed))}
+/* hero */
+.hero{position:relative;text-align:center;padding:84px 0 8px}
+.lanterns{position:absolute;inset:0 0 auto;height:0;pointer-events:none}
+.lan{position:absolute;top:0;transform-origin:top center;animation:sway 4.2s ease-in-out infinite;filter:drop-shadow(0 8px 14px var(--shadow))}
+.lan svg{display:block}
+.l1{left:2%}.l1 svg{width:56px;height:112px}
+.l2{right:3%;animation-delay:-1.9s}.l2 svg{width:42px;height:84px}
+.in{animation:rise 1s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--i,0)*.14s)}
+.moon{position:relative;width:112px;margin:0 auto -6px;filter:drop-shadow(0 8px 20px var(--shadow))}
+.moon svg{display:block;width:100%;height:auto}
+.moon i{position:absolute;right:-20px;top:10px;font-style:normal;color:var(--gold);font-size:22px}
+.arabic-title{font:700 clamp(2.5rem,9.5vw,4.6rem)/1.7 "Aref Ruqaa","Amiri",serif;direction:rtl;margin:0;color:var(--rosed)}
+.translit{font:italic 500 clamp(1.2rem,3.6vw,1.6rem)/1.3 "Cormorant Garamond",serif;color:var(--soft);margin:0 0 6px}
+.name{font:600 clamp(3.6rem,17vw,7.6rem)/.95 "Cormorant Garamond",serif;color:var(--rosed);margin:0;letter-spacing:-.01em}
+.name small{font-size:.38em;color:var(--gold);vertical-align:.7em;margin-left:.1em}
+.intro{max-width:440px;margin:16px auto 0;color:var(--soft);font-size:15.5px}
+.pearls{width:176px;height:14px;margin:26px auto;background:radial-gradient(circle at 7px 7px,#fff 0 1.6px,#f3dbe5 2.6px 5.2px,#e2b9ca 6px,transparent 6.4px) 0 0/22px 14px repeat-x;filter:drop-shadow(0 2px 2px var(--shadow))}
+/* mihrab card */
+.arch{position:relative;max-width:640px;margin:34px auto 0;padding:clamp(86px,17vw,124px) clamp(22px,6vw,56px) 46px;text-align:center;background:linear-gradient(180deg,var(--card),var(--bg));border:1.5px solid var(--gold);border-radius:min(320px,50%) min(320px,50%) 30px 30px/210px 210px 30px 30px;box-shadow:0 26px 60px var(--shadow)}
+.arch:before{content:"";position:absolute;inset:8px;border:1px solid var(--line);border-radius:inherit;pointer-events:none}
+.bismillah{font:400 clamp(1.5rem,4.4vw,2.1rem)/1.8 "Amiri",serif;direction:rtl;color:var(--gold);margin:0}
+.greeting{font:600 clamp(2rem,6vw,2.8rem)/1.15 "Cormorant Garamond",serif;color:var(--rosed);margin:8px 0 18px}
+.copy{max-width:52ch;margin:auto;font-size:clamp(15px,2.6vw,17px);line-height:1.95}
+.copy p{margin:10px 0}
+.dua{font:400 clamp(1.7rem,5vw,2.2rem)/1.8 "Amiri",serif;direction:rtl;color:var(--rosed);margin:20px 0 0}
+.dua-tr{font:italic 500 1.15rem "Cormorant Garamond",serif;color:var(--soft);margin:0}
+.signature{font:italic 600 1.8rem "Cormorant Garamond",serif;color:var(--rose);margin:24px 0 0}
+.actions{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin:28px 0 0}
+.reveal{display:none;max-width:600px;margin:24px auto 0;padding:28px 24px;text-align:center;background:var(--card);border:1px solid var(--line);border-radius:26px;box-shadow:0 16px 40px var(--shadow)}
+.reveal.open{display:block;animation:pop .5s ease both}
+.reveal h2{font:600 2rem/1.2 "Cormorant Garamond",serif;color:var(--rosed);margin:6px 0}
+.reveal p{margin:10px 0}
+.reveal .ar{font:400 1.8rem/1.8 "Amiri",serif;direction:rtl;color:var(--rosed)}
+/* invitation */
+.invite{max-width:680px;margin:64px auto 0;padding:clamp(26px,5vw,46px);text-align:center;background:var(--card);border:1px solid var(--line);border-radius:30px;box-shadow:0 22px 54px var(--shadow)}
+.invite h2{font:600 clamp(1.9rem,6vw,2.6rem)/1.15 "Cormorant Garamond",serif;color:var(--rosed);margin:6px 0 10px}
+.invite h3{font:600 1.7rem/1.2 "Cormorant Garamond",serif;color:var(--rosed);margin:0 0 6px}
+.invite p{max-width:52ch;margin:0 auto;color:var(--soft)}
+.steps{display:flex;justify-content:center;gap:8px;list-style:none;padding:0;margin:22px 0 4px;counter-reset:s}
+.steps li{counter-increment:s;font-size:13px;font-weight:600;padding:6px 14px 6px 8px;border:1px solid var(--line);border-radius:99px;color:var(--soft);display:flex;align-items:center;gap:7px}
+.steps li:before{content:counter(s);display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--blush);color:var(--ink);font-size:12px}
+.steps li.on{border-color:var(--rose);color:var(--ink)}
+.steps li.on:before,.steps li.done:before{background:var(--rose);color:var(--onrose)}
+.choices{display:grid;gap:10px;max-width:480px;margin:20px auto 0}
+.choices button{width:100%;text-align:left;padding:15px 20px}
+.choices button[aria-pressed=true],.dest button[aria-pressed=true]{background:var(--blush);border-color:var(--rose);box-shadow:inset 0 0 0 1px var(--rose)}
+.panel{display:none;margin-top:28px;padding-top:26px;border-top:1px solid var(--line)}
+.panel.show{display:block;animation:pop .45s ease both}
+.dest{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;max-width:520px;margin:18px auto 0}
+.dest button{border-radius:20px;padding:16px 8px;line-height:1.4}
+.dest span{display:block;font-size:28px;margin-bottom:4px}
+.cal{max-width:430px;margin:20px auto 0;padding:16px;background:var(--bg);border:1px solid var(--line);border-radius:22px}
+.cal-head{font:600 1.35rem "Cormorant Garamond",serif;color:var(--rosed);margin-bottom:10px;display:flex;justify-content:space-between;align-items:center}
+.grid{display:grid;grid-template-columns:repeat(7,1fr);gap:5px}
+.grid b{font-size:12px;color:var(--soft);padding:4px 0}
+.grid button{aspect-ratio:1;padding:0;border-radius:12px;font-size:14px;display:grid;place-items:center;background:var(--card)}
+.grid button.sug{border:1.5px solid var(--gold);font-weight:700}
+.grid button.picked{background:linear-gradient(135deg,var(--rose),var(--rosed));color:var(--onrose);border-color:transparent;box-shadow:0 5px 12px var(--shadow)}
+.grid button:disabled{opacity:.3;cursor:not-allowed}
+.note{font-size:13px;margin:12px 0 0}
+.chosen{font-weight:700;color:var(--rosed);margin:14px 0 0;min-height:1.7em}
+.send{margin-top:16px}
+.send:disabled{opacity:.45;cursor:not-allowed}
+.small{font-size:13px!important;margin-top:12px!important}
+.footer{text-align:center;color:var(--soft);font-size:13px;margin:36px 0 0}
+.float,.confetti{position:fixed;pointer-events:none}
+.float{bottom:-35px;z-index:3;color:var(--rose);animation:floatUp linear forwards}
+.confetti{top:-18px;z-index:5;animation:fall linear forwards}
+@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+@keyframes pop{from{opacity:0;transform:translateY(10px) scale(.97)}to{opacity:1;transform:none}}
+@keyframes twinkle{from{opacity:.15;transform:scale(.7)}to{opacity:.8;transform:scale(1.2) rotate(25deg)}}
+@keyframes sway{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(6deg)}}
+@keyframes floatUp{to{transform:translateY(-115vh) rotate(35deg);opacity:0}}
+@keyframes fall{to{transform:translateY(110vh) rotate(650deg);opacity:.8}}
+@media(max-width:520px){.dest{grid-template-columns:1fr}.dest button{display:flex;align-items:center;justify-content:center;gap:10px}.dest span{margin:0}.actions button{width:100%;max-width:300px}.l1{left:-4px}.l2{right:-2px}.steps li{padding-right:10px;font-size:12px}.cal{padding:12px}.grid{gap:4px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;animation-delay:0s!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd3e3"/><stop offset="1" stop-color="#e57ba5"/></linearGradient>
+<linearGradient id="mg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8e6bb"/><stop offset="1" stop-color="#c79b58"/></linearGradient>
+<symbol id="ln" viewBox="0 0 60 120"><path d="M30 0v26" stroke="#d6b77e" stroke-width="1.5"/><rect x="21" y="24" width="18" height="8" rx="3" fill="#d6b77e"/><path d="M30 32c21 0 27 14 27 28S51 88 30 88 3 74 3 60s6-28 27-28z" fill="url(#lg)"/><path d="M30 32v56M16 35c-8 14-8 38 0 50M44 35c8 14 8 38 0 50" stroke="#fff" stroke-opacity=".6" fill="none"/><rect x="21" y="87" width="18" height="7" rx="3" fill="#d6b77e"/><path d="M30 94v14" stroke="#d6b77e" stroke-width="1.5"/><circle cx="30" cy="112" r="4.5" fill="#fff" stroke="#d6b77e"/></symbol>
+</defs></svg>
+<div id="stars" aria-hidden="true"></div>
+<main class="page">
+  <header class="hero">
+    <div class="lanterns" aria-hidden="true">
+      <div class="lan l1"><svg><use href="#ln"/></svg></div>
+      <div class="lan l2"><svg><use href="#ln"/></svg></div>
+    </div>
+    <div class="moon in" style="--i:0" aria-hidden="true"><svg viewBox="0 0 120 120"><defs><mask id="mm"><rect width="120" height="120" fill="#fff"/><circle cx="80" cy="46" r="42" fill="#000"/></mask></defs><circle cx="55" cy="63" r="45" fill="url(#mg)" mask="url(#mm)"/></svg><i>✦</i></div>
+    <div class="arabic-title in" style="--i:1">بَارَكَ اللَّهُ فِي عُمْرِكِ</div>
+    <p class="translit in" style="--i:2">Barakallah fii umrik</p>
+    <h1 class="name in" style="--i:3">Madina<small>♡</small></h1>
+    <p class="intro in" style="--i:4">Semoga hari istimewamu dipenuhi cinta, doa baik, dan kebahagiaan yang tak terhingga.</p>
+  </header>
+
+  <div class="pearls" aria-hidden="true"></div>
+
+  <section class="arch in" style="--i:5">
+    <p class="bismillah">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+    <h2 class="greeting">Selamat Bertambah Usia</h2>
+    <div class="copy">
+      <p>Untuk Madina, sahabatku tersayang ♡</p>
+      <p>Semoga di usia yang baru ini, kamu selalu diberi kesehatan, kebahagiaan, dan rezeki yang melimpah. Semoga semua impianmu tercapai, setiap urusanmu dimudahkan, dan kamu selalu dikelilingi orang-orang yang tulus menyayangimu.</p>
+      <p>Tetaplah menjadi pribadi yang baik, ceria, dan istimewa. Jangan pernah berhenti bertumbuh, bermimpi, dan melakukan hal-hal hebat.</p>
+    </div>
+    <div class="dua">بَارَكَ اللَّهُ فِي عُمْرِكِ</div>
+    <p class="dua-tr">Semoga Allah memberkahi umurmu ♡</p>
+    <div class="pearls" aria-hidden="true" style="margin:24px auto 12px"></div>
+    <div class="copy"><p>Maaf kalau hadiahnya sederhana, semoga bisa bikin kamu bahagia yaa. Terima kasih sudah menjadi sahabat yang berharga.</p></div>
+    <p class="signature">Dengan doa terbaik ♡</p>
+  </section>
+
+  <div class="actions">
+    <button class="primary" id="open" aria-expanded="false" aria-controls="reveal">Buka pesan spesial ✨</button>
+    <button id="party">Taburkan kebahagiaan ♡</button>
+  </div>
+
+  <section class="reveal" id="reveal" aria-live="polite">
+    <div style="font-size:28px" aria-hidden="true">🌷 ✨ 🎀 ✨ 🌷</div>
+    <h2>Doa terbaik untuk Madina</h2>
+    <p>Semoga Allah senantiasa menjaga langkahmu, melapangkan hatimu, mengabulkan doa-doa baikmu, dan menghadirkan kebahagiaan dalam setiap perjalanan hidupmu.</p>
+    <div class="ar">آمِين يَا رَبَّ الْعَالَمِينَ</div>
+    <p><strong>Aamiin ya Rabbal ’alamin.</strong></p>
+  </section>
+
+  <section class="invite" id="birthdayInvite">
+    <div style="font-size:30px" aria-hidden="true">🌷 🎀 🌙</div>
+    <h2>Madina, ada kejutan lagi!</h2>
+    <p>Sebagai perayaan hari spesialmu, aku mau ngajak kamu menikmati waktu bersama dan merayakan ulang tahunmu dengan pengalaman yang seru. Kamu mau ikut?</p>
+    <ol class="steps" id="steps"><li class="on">Jawab</li><li>Tujuan</li><li>Tanggal</li></ol>
+
+    <div class="choices" id="answerChoices">
+      <button data-answer="Mauu!" aria-pressed="false">💗 Mauu!</button>
+      <button data-answer="Mauuu banget!" aria-pressed="false">🎀 Mauuu banget!</button>
+      <button data-answer="Mauuu banget, nanti kita atur jadwalnya" aria-pressed="false">🌷 Mauuu banget, nanti kita atur jadwalnya</button>
+    </div>
+
+    <div class="panel" id="destinationPanel">
+      <h3>Mau ke mana kita? ♡</h3>
+      <p>Pilih tujuan serunya.</p>
+      <div class="dest" id="destinationChoices">
+        <button data-destination="Tripel Hamak" aria-pressed="false"><span>⛰️</span>Tripel Hamak</button>
+        <button data-destination="Hauk" aria-pressed="false"><span>🌿</span>Hauk</button>
+        <button data-destination="Pilih sendiri" aria-pressed="false"><span>✨</span>Pilih sendiri</button>
+      </div>
+    </div>
+
+    <div class="panel" id="calendarPanel">
+      <h3>Kapan kita berangkat? 🌸</h3>
+      <p>Sabtu dan Minggu ini aku tandai dengan garis emas sebagai pilihan utama, tapi tanggal lain juga bisa dipilih.</p>
+      <div class="cal">
+        <div class="cal-head"><span aria-hidden="true">🌙</span>Desember 2026<span aria-hidden="true">🎀</span></div>
+        <div class="grid" id="calendarGrid"></div>
+        <p class="note">Pilihan utama: Sabtu, 19 Desember dan Minggu, 20 Desember 2026.</p>
+        <div class="chosen" id="selectedDate" aria-live="polite">Belum ada tanggal dipilih</div>
+      </div>
+      <button class="send" id="sendInvite" disabled>Kirim pilihan ke WhatsApp ♡</button>
+      <p class="small">WhatsApp akan terbuka dengan pesan yang sudah disiapkan. Jadwal final tetap kita sepakati bersama, ya.</p>
+    </div>
+  </section>
+
+  <footer class="footer">Dibuat dengan tulus untuk Madina ♡</footer>
+</main>
+<script>
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const $=id=>document.getElementById(id);
+const field=$('stars');
+for(let i=0;i<28;i++){const s=document.createElement('span');s.className='star';s.textContent=['✧','✦','·'][i%3];s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.fontSize=(10+Math.random()*13)+'px';s.style.animationDelay=Math.random()*3+'s';field.appendChild(s)}
+function celebrate(){
+ if(reduce)return;
+ const c=['#e98db2','#f6bfd2','#d8b77d','#ffffff','#c78aa5'];
+ for(let i=0;i<90;i++){const e=document.createElement('i');e.className='confetti';e.style.left=Math.random()*100+'vw';e.style.background=c[i%c.length];e.style.width=(5+Math.random()*7)+'px';e.style.height=(8+Math.random()*10)+'px';e.style.borderRadius=Math.random()>.5?'50%':'2px';e.style.animationDuration=(2.5+Math.random()*2.5)+'s';e.style.animationDelay=Math.random()*.45+'s';document.body.appendChild(e);setTimeout(()=>e.remove(),5600)}
+}
+function floatOne(){
+ if(reduce||document.hidden)return;
+ const e=document.createElement('span');e.className='float';e.textContent=['♡','✧','🌸','🤍'][Math.floor(Math.random()*4)];e.style.left=Math.random()*100+'vw';e.style.fontSize=(13+Math.random()*17)+'px';e.style.animationDuration=(8+Math.random()*6)+'s';document.body.appendChild(e);setTimeout(()=>e.remove(),14500);
+}
+setInterval(floatOne,1200);
+setTimeout(celebrate,900);
+const openBtn=$('open'),reveal=$('reveal');
+openBtn.addEventListener('click',()=>{
+ const o=reveal.classList.toggle('open');
+ openBtn.textContent=o?'Tutup pesan ♡':'Buka pesan spesial ✨';
+ openBtn.setAttribute('aria-expanded',o);
+ if(o){reveal.scrollIntoView({behavior:'smooth',block:'center'});celebrate()}
+});
+$('party').addEventListener('click',celebrate);
+
+(function(){
+ const answers=[...document.querySelectorAll('#answerChoices button')];
+ const dests=[...document.querySelectorAll('#destinationChoices button')];
+ const steps=[...document.querySelectorAll('#steps li')];
+ const destPanel=$('destinationPanel'),calPanel=$('calendarPanel');
+ const grid=$('calendarGrid'),label=$('selectedDate'),send=$('sendInvite');
+ let answer='',destination='',chosen='';
+ function setStep(n){steps.forEach((s,i)=>{s.classList.toggle('on',i===n);s.classList.toggle('done',i<n)})}
+ function pick(list,btn){list.forEach(b=>b.setAttribute('aria-pressed',b===btn))}
+ answers.forEach(b=>b.addEventListener('click',()=>{
+  answer=b.dataset.answer;pick(answers,b);
+  destPanel.classList.add('show');if(!destination)setStep(1);
+  destPanel.scrollIntoView({behavior:'smooth',block:'nearest'});celebrate();
+ }));
+ dests.forEach(b=>b.addEventListener('click',()=>{
+  destination=b.dataset.destination;pick(dests,b);
+  calPanel.classList.add('show');setStep(2);
+  if(!grid.children.length)render();
+  calPanel.scrollIntoView({behavior:'smooth',block:'nearest'});
+ }));
+ function render(){
+  ['Min','Sen','Sel','Rab','Kam','Jum','Sab'].forEach(d=>{const e=document.createElement('b');e.textContent=d;grid.appendChild(e)});
+  for(let i=0;i<2;i++)grid.appendChild(document.createElement('span')); // 1 Des 2026 jatuh pada hari Selasa
+  const now=new Date(),inMonth=now.getFullYear()===2026&&now.getMonth()===11;
+  for(let day=1;day<=31;day++){
+   const b=document.createElement('button');b.type='button';b.textContent=day;
+   if(day===19||day===20)b.classList.add('sug');
+   if(inMonth&&day<now.getDate())b.disabled=true;
+   b.addEventListener('click',()=>{
+    chosen=day;
+    grid.querySelectorAll('button').forEach(x=>x.classList.remove('picked'));
+    b.classList.add('picked');
+    const wd=new Date(2026,11,day).toLocaleDateString('id-ID',{weekday:'long'});
+    label.textContent=`♡ ${wd}, ${day} Desember 2026`;
+    send.disabled=false;
+   });
+   grid.appendChild(b);
+  }
+ }
+ send.addEventListener('click',()=>{
+  if(!answer||!destination||!chosen)return;
+  const dt=new Date(2026,11,chosen).toLocaleDateString('id-ID',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+  const msg=['Assalamu’alaikum! Ini jawaban Madina untuk kejutan ulang tahunnya 🎀','',`Jawaban: ${answer}`,`Tujuan pilihan: ${destination}`,`Tanggal pilihan: ${dt}`,'','Yuk kita bicarakan detail dan pastikan jadwal serta rencana perjalanan yang aman bersama-sama. ♡'].join('\n');
+  window.open('https://wa.me/6287711026511?text='+encodeURIComponent(msg),'_blank','noopener');
+ });
+})();
+</script>
+</body>
+</html>
